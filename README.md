@@ -1,4 +1,4 @@
-#Sports Club & Court Booking System
+# Sports Club & Court Booking System
 
 A Java console application that manages court bookings, member discount tiers, booking policies,
 equipment add-ons and fee calculation. Built for OOP1 Assignment 2026_27.
